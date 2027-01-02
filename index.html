@@ -15,9 +15,8 @@
        color:var(--ink);background:var(--cream);line-height:1.55}
   .wrap{max-width:880px;margin:0 auto;padding:0 20px}
   header{padding:56px 0 8px;text-align:center}
-  .badge{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;
-         padding:4px 14px;font-size:13px;color:var(--muted);letter-spacing:.04em}
-  h1{font-size:clamp(32px,6vw,52px);line-height:1.08;margin:18px 0 10px}
+  h1,h2,.price b{font-family:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif}
+  h1{font-size:clamp(34px,6.4vw,56px);line-height:1.05;letter-spacing:-.015em;font-weight:700;margin:10px 0 12px}
   h1 .hl{color:var(--accent)}
   .lede{font-size:clamp(16px,2.6vw,19px);color:var(--muted);max-width:620px;margin:0 auto}
   .rule{font-weight:700;font-size:clamp(17px,3vw,21px);margin:26px auto 0;max-width:560px}
@@ -28,12 +27,15 @@
   .btn-primary:hover{background:var(--accent-dark)}
   .btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
   section{padding:38px 0 6px}
-  h2{font-size:clamp(23px,4vw,30px);margin:0 0 6px}
+  h2{font-size:clamp(25px,4.2vw,33px);letter-spacing:-.01em;line-height:1.15;margin:0 0 8px}
   .sub{color:var(--muted);margin:0 0 22px;max-width:640px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+  .grid.samples{grid-template-columns:1.45fr 1fr 1fr}
+  .card.featured{border-top:4px solid var(--accent);background:var(--soft)}
+  .card.featured h3{font-size:23px}
+  @media (max-width:760px){.grid,.grid.samples{grid-template-columns:1fr}}
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;
         display:flex;flex-direction:column}
-  .card .tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
   .card h3{margin:8px 0 8px;font-size:20px;line-height:1.25}
   .card p{color:var(--muted);margin:0 0 14px;font-size:15px;flex:1}
   .card ul{margin:0 0 16px;padding-left:18px;color:var(--muted);font-size:14px}
@@ -57,54 +59,50 @@
 <body>
 <div class="wrap">
 
-  <header>
-    <span class="badge">SMALL SPACE FIX LAB</span>
+  <header id="top">
     <h1>Your small apartment,<br><span class="hl">fixed on paper first.</span></h1>
-    <p class="lede">Layout fixes, renovation quote breakdowns, and a free checklist —
+    <p class="lede">Layout fixes, renovation quote breakdowns, and a free checklist,
       so you measure the swing before you spend on the sofa.</p>
     <p class="rule">Measure the swing, not just the wall.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="https://small-space-fix-lab.kit.com/small-space-fix-checklist">Get the free checklist</a>
-      <a class="btn btn-ghost" href="#services">See the services</a>
+      <a class="btn btn-ghost" href="#services">See prices and samples</a>
     </div>
   </header>
 
   <section id="services">
-    <h2>Services</h2>
+    <h2>Two paid fixes, one free checklist</h2>
     <p class="sub">Small, fixed-scope jobs with a clear deliverable. Prices below are
-      starting points — final quote depends on room size and scope, confirmed before any work starts.</p>
+      starting points. The final quote depends on room size and scope, confirmed before any work starts.</p>
     <div class="grid">
 
-      <div class="card">
-        <span class="tag">Layout</span>
+      <div class="card featured">
         <h3>Small Apartment Layout Fix</h3>
         <p>Send a floor plan or room measurements and photos. You get a reworked layout
-           that clears walkways, door swings, and dead corners — before you buy anything.</p>
+           that clears walkways, door swings, and dead corners, before you buy anything.</p>
         <ul>
           <li>Before / after plan diagrams</li>
-          <li>Furniture sizes that actually fit</li>
+          <li>Furniture sizes checked against the room</li>
           <li>Walkway &amp; door-swing checks</li>
         </ul>
         <div class="price">from <b>$49</b> per room</div>
-        <a class="sample" href="samples/layout-before-after.pdf">See a sample layout fix (PDF) →</a>
+        <a class="sample" href="samples/layout-before-after.pdf">See a sample layout fix (PDF)</a>
       </div>
 
       <div class="card">
-        <span class="tag">Quotes &amp; budgets</span>
         <h3>Renovation Quote Breakdown</h3>
-        <p>Send a contractor quote. It comes back split line by line — quantities, unit
-           prices, what is missing, and where the money quietly leaks.</p>
+        <p>Send a contractor quote. It comes back split line by line: quantities, unit
+           prices, what is missing, and where the money leaks.</p>
         <ul>
           <li>Every line item priced separately</li>
           <li>Missing-scope flags</li>
           <li>Editable budget spreadsheet</li>
         </ul>
         <div class="price">from <b>$39</b> per quote</div>
-        <a class="sample" href="samples/renovation-budget-template.xlsx">See a sample budget template (Excel) →</a>
+        <a class="sample" href="samples/renovation-budget-template.xlsx">See a sample budget template (Excel)</a>
       </div>
 
       <div class="card">
-        <span class="tag">Free</span>
         <h3>Free 27-Point Checklist</h3>
         <p>The printable checklist behind every fix on this page: 27 checks to run
            room by room before you buy, drill, or sign a quote.</p>
@@ -113,58 +111,55 @@
           <li>Outlets, quotes &amp; renter-safe fixes</li>
           <li>Print it, tick it with a tape measure</li>
         </ul>
-        <div class="price"><b>Free</b> — email delivery</div>
-        <a class="sample" href="https://small-space-fix-lab.kit.com/small-space-fix-checklist">Send me the checklist →</a>
+        <div class="price"><b>Free</b>, sent by email</div>
+        <a class="sample" href="https://small-space-fix-lab.kit.com/small-space-fix-checklist">Send me the checklist</a>
       </div>
 
     </div>
   </section>
 
   <section id="samples">
-    <h2>Sample work</h2>
+    <h2>See the deliverable before you pay</h2>
     <p class="sub">Real deliverable formats, sample content. Open them to see exactly
       what a finished job looks like.</p>
-    <div class="grid">
-      <div class="card">
-        <span class="tag">Sample · PDF</span>
-        <h3>Layout: before / after</h3>
+    <div class="grid samples">
+      <div class="card featured">
+        <h3>Layout: before / after (PDF)</h3>
         <p>A one-page living-room fix: sofa pulled 20 in (50 cm) off the wall,
            walkway cleared, door swing respected.</p>
-        <a class="sample" href="samples/layout-before-after.pdf">Open the PDF →</a>
+        <a class="sample" href="samples/layout-before-after.pdf">Open the PDF</a>
       </div>
       <div class="card">
-        <span class="tag">Sample · Excel</span>
-        <h3>Renovation budget template</h3>
-        <p>Categories, quantities, unit prices and live totals — the same sheet
+        <h3>Renovation budget template (Excel)</h3>
+        <p>Categories, quantities, unit prices and live totals, in the same sheet
            structure used in quote breakdowns.</p>
-        <a class="sample" href="samples/renovation-budget-template.xlsx">Download the spreadsheet →</a>
+        <a class="sample" href="samples/renovation-budget-template.xlsx">Download the spreadsheet</a>
       </div>
       <div class="card">
-        <span class="tag">Sample · Web</span>
-        <h3>QR price-menu page</h3>
+        <h3>QR price-menu page (web)</h3>
         <p>A phone-friendly menu / price page a small cafe or studio can link
            from a table QR code. No app, no PDF zooming.</p>
-        <a class="sample" href="samples/price-menu.html">Open the sample page →</a>
+        <a class="sample" href="samples/price-menu.html">Open the sample page</a>
       </div>
     </div>
   </section>
 
-  <section>
-    <h2>How it works</h2>
+  <section id="how">
+    <h2>Price agreed in writing first</h2>
     <div class="how">
       <ol>
-        <li><b>Send the starting point</b> — floor plan, measurements, photos, or the quote you received.</li>
-        <li><b>Get a fixed quote first</b> — scope and price confirmed in writing before work starts.</li>
-        <li><b>Receive the deliverable</b> — annotated plan, breakdown sheet, or page, ready to use.</li>
+        <li><b>Send the starting point:</b> floor plan, measurements, photos, or the quote you received.</li>
+        <li><b>Get a fixed quote first:</b> scope and price confirmed in writing before work starts.</li>
+        <li><b>Receive the deliverable:</b> annotated plan, breakdown sheet, or page, ready to use.</li>
       </ol>
     </div>
   </section>
 
-  <section>
+  <section id="checklist">
     <div class="free">
-      <h2>Start with the free checklist</h2>
+      <h2>The free checklist, by email</h2>
       <p>27 checks that stop the expensive mistakes. Enter your email and the
-         printable PDF is on its way — one small fix at a time, no spam.</p>
+         printable PDF is on its way. One small fix at a time, no spam.</p>
       <a class="btn btn-primary" href="https://small-space-fix-lab.kit.com/small-space-fix-checklist">Send me the checklist</a>
     </div>
   </section>
